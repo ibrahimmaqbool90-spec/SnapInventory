@@ -14,7 +14,7 @@ Everything runs in your browser with GitHub Codespaces and deploys to Streamlit 
 
 *Students: complete this section after deploying your app (see Section 7 of `LAB.md`). Answer the three questions in your own words (1–2 lines each) without using AI tools.*
 
-- **Live app:** *(paste your `https://...streamlit.app` link here)*
+- **Live app:** *((https://snapinventory-2awqrhwhmx2fehy4cucgn5.streamlit.app/))*
 
 ### Confidence threshold experiment
 
